@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Automação Industrial Futurista</title>
     <link rel="stylesheet" href="layout.css">
->
 </head>
 <body>
     <header>
@@ -13,7 +12,7 @@
         <nav>
             <ul>
                 <li><a href="#redes">Redes Industriais</a></li>
-                <li><a href="#clps">CLPs</a></li>
+                <li><a href="#clps" id="link-clps">CLPs</a></li>
                 <li><a href="#ihms">IHMs</a></li>
                 <li><a href="#linguagens">Linguagens</a></li>
             </ul>
@@ -34,6 +33,9 @@
         <section id="clps">
             <h2>CLPs</h2>
             <p>Programação, topologias e arquiteturas com controladores como Siemens, Allen-Bradley, WEG, Schneider e outros.</p>
+
+            <!-- Div onde a imagem será exibida -->
+            <div id="imagem-clp" style="margin-top: 20px;"></div>
         </section>
 
         <section id="ihms">
@@ -50,5 +52,25 @@
     <footer>
         <p>&copy; 2025 Automação Industrial Futurista. Todos os direitos reservados.</p>
     </footer>
+
+    <!-- Script JavaScript -->
+    <script>
+        // Obtém o link e a div onde a imagem será exibida
+        const linkCLPs = document.getElementById('link-clps');
+        const divImagem = document.getElementById('imagem-clp');
+
+        linkCLPs.addEventListener('click', function(event) {
+            // Mostra a imagem apenas se ela ainda não foi inserida
+            if (!divImagem.querySelector('img')) {
+                const img = document.createElement('img');
+                img.src = 'curso.jpeg'; // Caminho da imagem
+                img.alt = 'Imagem do curso de CLPs';
+                img.style.maxWidth = '100%';
+                img.style.borderRadius = '8px';
+                img.style.marginTop = '10px';
+                divImagem.appendChild(img);
+            }
+        });
+    </script>
 </body>
 </html>
