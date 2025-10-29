@@ -1,0 +1,93 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    color: #00ffe7;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1111;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #00ffe7;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #00ffe7;
+    text-shadow: 0 0 10px #00ffe7;
+}
+
+nav ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #00ffe7;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffffff;
+}
+
+#hero {
+    background: radial-gradient(circle, #00ffe7 0%, #0f0f0f 100%);
+    text-align: center;
+    padding: 60px 20px;
+    margin-bottom: 40px;
+}
+
+#hero h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+#hero p {
+    font-size: 1.2em;
+    color: #c0fff9;
+}
+
+main {
+    padding: 0 10%;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+section h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+    border-left: 4px solid #00ffe7;
+    padding-left: 10px;
+}
+
+section p {
+    font-size: 1.1em;
+    color: #cccccc;
+}
+
+footer {
+    background-color: #111;
+    text-align: center;
+    padding: 20px;
+    color: #00ffe7;
+    border-top: 2px solid #00ffe7;
+    margin-top: 60px;
+}
